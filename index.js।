@@ -1,0 +1,10 @@
+const config = require("./config.json");
+
+console.log("================================");
+console.log("HASIR HAAT AI OFFICE");
+console.log("================================");
+console.log("Project:", config.project.name);
+console.log("Version:", config.project.version);
+console.log("Environment:", config.environment);
+console.log("Timezone:", config.timezone);
+console.log("AI Office is ready!");
