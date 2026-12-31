@@ -1,0 +1,9 @@
+{
+  "name": "hasir-haat-ai-office",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous AI YouTube Management Office",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
