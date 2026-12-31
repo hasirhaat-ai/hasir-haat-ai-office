@@ -1,0 +1,9 @@
+{
+  "project": {
+    "name": "hasir-haat-ai-office",
+    "description": "Autonomous AI YouTube Management Office",
+    "version": "1.0.0"
+  },
+  "environment": "development",
+  "timezone": "Asia/Dhaka"
+}
